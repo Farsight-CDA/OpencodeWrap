@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-release_url=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.17-4823843970351104
+release_url=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.1-5833254750781440
 case "$(uname -m)" in
     x86_64)
         archive=linux-x64/cli_linux_x64.tar.gz
-        checksum=71a967aa16e0ab5d87196bcd6772130bdab55b2fd768cd24d21b1da401ff9f60280b976cad3dc14a2d646233b0eaf8caf87c490eed73044d54550cbb3d8d67d2
+        checksum=30b9f46b8d3574f6b264ea4599d98ef026e32b46e0bcb1605221d8e2796968adf7ab5e5fafefde73719bca5fc3cc481fdc2716061d0463c76961533e3ebcf2c0
         ;;
     aarch64)
         archive=linux-arm/cli_linux_arm64.tar.gz
-        checksum=e4f086d0730b325cfd438ea90396ee78eb23a3110ef7f792824c8817b8d0432462b7b5f91b3d933fc1932a6f4ba73de505e2e96f44448c9fb2427292ead716f7
+        checksum=285b61051acd1d6ff45caf837e7ec8c967fd19ebaae3f9f497f1e1518d90c7eed0cff59a5d210d59f52488655868e405f4fef4cd3d9c9908cd7288edf75cd474
         ;;
     *)
         printf 'Antigravity CLI does not support architecture %s.\n' "$(uname -m)" >&2
