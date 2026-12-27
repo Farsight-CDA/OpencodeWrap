@@ -1,4 +1,4 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "plugins": ["github:Farsight-CDA/opencode-antigravity-acp#87778b9a6afb72ef97e5aeeaf3d8c04c5587e0e6"]
+  "plugins": ["github:Farsight-CDA/opencode-antigravity-acp#main"]
 }

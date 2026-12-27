@@ -79,7 +79,7 @@ Addons are folders that get layered on top of the profile for a run. Use them fo
 | --- | --- |
 | `frontend-design` | The frontend design skill |
 | `claude-code` | The `claude` CLI, formerly included in `all-in-one`. Enable this addon to keep using it; the sign-in directory is still `/ocw/state/claude-code`. |
-| `antigravity` | Google's `agy` CLI and [Farsight's `opencode-antigravity-acp` fork](https://github.com/Farsight-CDA/opencode-antigravity-acp/tree/87778b9a6afb72ef97e5aeeaf3d8c04c5587e0e6), with Code Mode enabled by default. Run `agy` in the terminal pane or select an **Antigravity (ACP)** model in OpenCode. |
+| `antigravity` | Google's `agy` CLI and the [`main` branch of Farsight's `opencode-antigravity-acp` fork](https://github.com/Farsight-CDA/opencode-antigravity-acp/tree/main), with Code Mode enabled by default. Run `agy` in the terminal pane or select an **Antigravity (ACP)** model in OpenCode. |
 
 ```powershell
 ocw addon add <name>   # create %USERPROFILE%\.opencode-wrap\addons\<name>
